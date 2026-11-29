@@ -1,0 +1,1 @@
+Sitemap: https://path.lumbermen.org/sitemap.xml
